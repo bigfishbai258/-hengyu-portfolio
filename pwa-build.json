@@ -1,10 +1,10 @@
 {
-  "version": "0e65f12b7db306ab",
-  "bytes": 1262615,
-  "totalBytes": 50981387,
+  "version": "a5fc1368a6d8eb8c",
+  "bytes": 1278106,
+  "totalBytes": 62818786,
   "files": [
-    "assets/index-BQsNgr0B.js",
-    "assets/index-Cs6eewia.css",
+    "assets/index-Di8rKIGG.css",
+    "assets/index-cL4lyR2d.js",
     "favicon.svg",
     "icons/app-icon.svg",
     "icons/apple-touch-icon.png",
@@ -14,5 +14,5 @@
     "index.html",
     "manifest.webmanifest"
   ],
-  "totalFiles": 879
+  "totalFiles": 930
 }
