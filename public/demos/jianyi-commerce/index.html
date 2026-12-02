@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>见艺造物 × 见艺云台 · 非遗商业双端实时联动原型</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="mode-dual">
+  <!-- Minimal Presentation Switcher -->
+  <header class="stage-bar">
+    <div class="stage-brand">
+      <img class="stage-app-icon" src="assets/icons/jianyi_app_icon.png" alt="见艺" />
+      <span class="stage-title">见艺造物 × 见艺云台</span>
+    </div>
+
+    <div class="mode-switch" role="tablist" aria-label="视角切换">
+      <button class="mode-btn active" data-mode="dual">双端联动</button>
+      <button class="mode-btn" data-mode="mobile">小程序</button>
+      <button class="mode-btn" data-mode="desktop">商家后台</button>
+    </div>
+
+    <div class="stage-actions">
+      <span class="sync-dot-pill">
+        <span class="pulse-dot"></span>
+        实时同步
+      </span>
+      <button class="stage-ghost-btn" id="btnCleanCapture" title="隐藏顶部栏便于截图，按 ESC 恢复">纯净截屏</button>
+    </div>
+  </header>
+
+  <div class="toast-stack" id="toastStack"></div>
+
+  <main class="workspace-shell">
+    <!-- ==================== LEFT: WeChat Mini-Program ==================== -->
+    <section class="mobile-pane" aria-label="见艺造物微信小程序">
+      <div class="phone-device">
+        <div class="phone-screen">
+          <div class="mp-statusbar">
+            <span class="tabular" id="mpClock">14:32</span>
+            <span style="font-size:11px;letter-spacing:0.04em;">5G · 98%</span>
+          </div>
+
+          <div class="mp-navbar">
+            <div class="mp-brand">
+              <img class="mp-app-icon" src="assets/icons/jianyi_app_icon.png" alt="见艺 App 图标" />
+              <span class="mp-brand-name">见艺造物</span>
+            </div>
+            <div class="wx-capsule" aria-label="微信小程序胶囊">
+              <div class="wx-capsule-dots"><span></span><span></span><span></span></div>
+              <div class="wx-capsule-sep"></div>
+              <div class="wx-capsule-ring"></div>
+            </div>
+          </div>
+
+          <div class="mp-body" id="mpBody"></div>
+
+          <!-- Unified Monochrome Solid Glyph Tabbar: 造物 | 工坊 | 购物袋 | 我的 -->
+          <nav class="mp-tabbar" id="mpTabbar">
+            <button class="mp-tab active" data-mptab="shop">
+              <span class="mp-tab-ico" aria-hidden="true">
+                <!-- 造物：实心团扇单色剪影 -->
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2.5a7.5 7.5 0 0 0-1.1 14.92V21a1.1 1.1 0 1 0 2.2 0v-3.58A7.5 7.5 0 0 0 12 2.5Zm0 4.3c.9 1.5 2.1 2.4 3.2 3.2-1.1.8-2.3 1.7-3.2 3.2-.9-1.5-2.1-2.4-3.2-3.2 1.1-.8 2.3-1.7 3.2-3.2Z"/>
+                </svg>
+              </span>
+              <span>造物</span>
+            </button>
+            <button class="mp-tab" data-mptab="workshops">
+              <span class="mp-tab-ico" aria-hidden="true">
+                <!-- 工坊：实心中式飞檐亭阁单色剪影 -->
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 3.2c-2.6 2.8-5.5 4.8-8.7 5.5-.6.14-.65 1-.06 1.22 1.1.4 2.24.66 3.46.78h10.6c1.22-.12 2.36-.38 3.46-.78.59-.22.54-1.08-.06-1.22-3.2-.7-6.1-2.7-8.7-5.5Z"/>
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M6.4 11.8h11.2v7.7a1.5 1.5 0 0 1-1.5 1.5H7.9a1.5 1.5 0 0 1-1.5-1.5v-7.7Zm5.6 2.7a2.2 2.2 0 0 0-2.2 2.2V21h4.4v-4.3a2.2 2.2 0 0 0-2.2-2.2Z"/>
+                </svg>
+              </span>
+              <span>工坊</span>
+            </button>
+            <button class="mp-tab" data-mptab="bag" id="tabBagBtn">
+              <span class="mp-tab-ico" aria-hidden="true">
+                <!-- 购物袋：单色实心圆角购物袋剪影 -->
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18 6h-2a4 4 0 0 0-8 0H6a2.5 2.5 0 0 0-2.48 2.22l-1 10A2.5 2.5 0 0 0 5 21h14a2.5 2.5 0 0 0 2.48-2.78l-1-10A2.5 2.5 0 0 0 18 6Zm-6-2a2 2 0 0 1 2 2h-4a2 2 0 0 1 2-2Z"/>
+                </svg>
+                <span class="tab-bag-badge tabular" id="tabBagBadge" style="display:none;">0</span>
+              </span>
+              <span>购物袋</span>
+            </button>
+            <button class="mp-tab" data-mptab="mine">
+              <span class="mp-tab-ico" aria-hidden="true">
+                <!-- 我的：同款单色实心圆润人像剪影 -->
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <circle cx="12" cy="7.5" r="4.2"/>
+                  <path d="M4.5 19.6c0-3.7 3.35-6.1 7.5-6.1s7.5 2.4 7.5 6.1c0 .8-.65 1.4-1.45 1.4H5.95c-.8 0-1.45-.6-1.45-1.4Z"/>
+                </svg>
+              </span>
+              <span>我的</span>
+            </button>
+          </nav>
+
+          <div class="mp-sheet-backdrop" id="mpSheetBackdrop">
+            <div class="mp-sheet" id="mpSheetContent"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RIGHT: Desktop Operations Dashboard ==================== -->
+    <section class="desktop-pane" aria-label="见艺云台商家后台">
+      <aside class="dash-sidebar">
+        <div class="dash-brand">
+          <img class="dash-app-icon" src="assets/icons/jianyi_app_icon.png" alt="见艺" />
+          <div class="dash-brand-title">见艺云台</div>
+        </div>
+
+        <nav class="dash-nav" id="dashNav">
+          <button class="dash-nav-item active" data-dashview="overview">
+            <span><i class="nav-dot"></i>经营总览</span>
+            <span class="dash-nav-count tabular" id="navPendingCount">2</span>
+          </button>
+          <button class="dash-nav-item" data-dashview="products">
+            <span><i class="nav-dot"></i>文创商品</span>
+          </button>
+          <button class="dash-nav-item" data-dashview="schedule">
+            <span><i class="nav-dot"></i>工坊核销</span>
+          </button>
+        </nav>
+
+        <div class="dash-sidebar-foot">
+          <div class="dash-avatar">林</div>
+          <div>
+            <div style="font-size:12.5px;font-weight:700;">林微静</div>
+            <div style="font-size:10.5px;color:var(--ink-muted);">品牌主理人</div>
+          </div>
+        </div>
+      </aside>
+
+      <div class="dash-main" id="dashMain"></div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="proofModalBackdrop">
+    <div class="proof-modal" id="proofModalBody"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

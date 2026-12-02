@@ -14,6 +14,7 @@ export interface ArchiveRecord {
   source: string;
   images: {src:string;caption:string;width:number;height:number;original?:string}[];
   video: string;
+  demo?: string;
 }
 
 export const records: ArchiveRecord[] = content.records;

@@ -13,7 +13,10 @@ export function portfolioOverview(r: ArchiveRecord) {
       ? '<div class="portfolio-brief"><b>项目负责人 · 张恒瑀</b><span>目标用户：设计行业从事人员</span><span>宣传先进工具的设计增效，鼓励学习并掌握先进工具。</span></div>'
       : '';
   const intro = `<div class="panel-label">PROJECT OVERVIEW / 项目概述</div><p>${escapeHtml(r.abstract)}</p>${lead}`;
-  const controls = `<div class="portfolio-links">${r.video ? `<a href="${escapeHtml(r.video)}" target="_blank" rel="noopener">▷ 观看完整视频</a>` : ''}<a href="${assetUrl('portfolio.pdf')}" target="_blank" rel="noopener">完整作品集 PDF</a>${r.images.length ? '<button data-tab="history">查看作品图集</button>' : '<a href="mailto:3104221252@qq.com">3104221252@qq.com</a>'}</div>`;
+  const demoLink = r.demo
+    ? `<a class="portfolio-demo-btn" href="${assetUrl(r.demo)}" target="_blank" rel="noopener">◈ 进入 HTML 交互原型 ↗</a>`
+    : '';
+  const controls = `<div class="portfolio-links">${demoLink}${r.video ? `<a href="${escapeHtml(r.video)}" target="_blank" rel="noopener">▷ 观看完整视频</a>` : ''}<a href="${assetUrl('portfolio.pdf')}" target="_blank" rel="noopener">完整作品集 PDF</a>${r.images.length ? '<button data-tab="history">查看作品图集</button>' : '<a href="mailto:3104221252@qq.com">3104221252@qq.com</a>'}</div>`;
   return (
     intro +
     controls +
@@ -34,7 +37,10 @@ export function portfolioGallery(r: ArchiveRecord) {
     return `<div class="panel-label">CONTACT / 联系方式</div><p>张恒瑀<br>江苏师范大学科文学院 / 视觉传达设计</p><div class="portfolio-links"><a href="mailto:3104221252@qq.com">3104221252@qq.com</a><a href="${assetUrl('portfolio.pdf')}" download="张恒瑀_设计师助理求职作品集.pdf">下载完整作品集</a></div>`;
   // Avoid native loading="lazy" inside CSS-rotated mobile scroll containers where
   // WebKit/Chromium intersection observers can fail to trigger off-axis images.
-  return `<div class="panel-label">WORK COLLECTION / ${r.images.length} 幅画面</div><div class="portfolio-gallery">${r.images
+  const demoBar = r.demo
+    ? `<div class="portfolio-links"><a class="portfolio-demo-btn" href="${assetUrl(r.demo)}" target="_blank" rel="noopener">◈ 进入 HTML 交互原型 ↗</a></div>`
+    : '';
+  return `<div class="panel-label">WORK COLLECTION / ${r.images.length} 幅画面</div>${demoBar}<div class="portfolio-gallery">${r.images
     .map(
       (im, i) =>
         `<figure><button data-art="${i}" aria-label="放大${escapeHtml(im.caption)}">${workImgTag(im.src, im.caption)}</button><figcaption>${escapeHtml(r.video ? '扫码观看完整视频' : im.caption)} <button data-art="${i}">放大查看 ＋</button></figcaption></figure>`,

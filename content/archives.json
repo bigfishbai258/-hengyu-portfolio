@@ -1,14 +1,14 @@
 {
   "categories": [
     "海报与视觉",
-    "图形与信息",
+    "UI与图形",
     "毕业设计",
     "品牌与三维",
     "动态与个人"
   ],
   "columns": [
     "海报与视觉",
-    "图形与信息",
+    "UI与图形",
     "毕业设计",
     "品牌与三维",
     "动态与个人"
@@ -376,7 +376,7 @@
       "title": "徐州城市图标",
       "en": "XUZHOU / ICON SYSTEM",
       "department": "Photoshop / Illustrator / Seedream 2.0",
-      "category": "图形与信息",
+      "category": "UI与图形",
       "date": "个人设计作品集",
       "lead": "张恒瑀",
       "clearance": "DESIGN PORTFOLIO",
@@ -410,7 +410,7 @@
       "title": "香牌香方 · 信息可视化",
       "en": "INCENSE / INFORMATION DESIGN",
       "department": "Photoshop / Illustrator / Seedream 2.0",
-      "category": "图形与信息",
+      "category": "UI与图形",
       "date": "个人设计作品集",
       "lead": "张恒瑀",
       "clearance": "DESIGN PORTFOLIO",
@@ -687,22 +687,385 @@
       "id": "X-021",
       "title": "关于张恒瑀",
       "en": "ZHANG HENGYU / PROFILE",
-      "department": "Photoshop / Illustrator / Cinema 4D / After Effects / AIGC",
+      "department": "Figma / Photoshop / Illustrator / Cinema 4D / After Effects / AIGC",
       "category": "动态与个人",
-      "date": "江苏师范大学科文学院 / 视觉传达设计",
-      "lead": "张恒瑀 · 平面视觉设计 / 设计师助理求职方向",
+      "date": "江苏师范大学科文学院 / 视觉传达设计（GPA 3.33/4）",
+      "lead": "张恒瑀 · 视觉传达 / 设计师助理 / UI设计实习生",
       "clearance": "DESIGNER PROFILE",
-      "abstract": "以视觉传达设计专业学习为基础，关注画面的秩序、色彩关系与信息传达。作品涵盖主题海报、品牌视觉、图形与信息设计，并延伸至三维和动态表达。",
+      "abstract": "以视觉传达设计专业学习为基础，专注品牌视觉、商业物料、三维包装渲染与移动端/B端数字产品界面设计，并结合 AI 工具链提升从原型验证到成稿落地的全链路效率。",
       "findings": [
-        "设计基础与能力：具备视觉传达设计专业基础，对平面设计中的版式编排、色彩搭配、图形表达及信息层级具有初步认识和审美判断。关注画面的整体协调性、阅读顺序与信息传达效率。",
-        "排版与构图：理解基础网格、对齐、间距与留白关系，关注视觉重心和画面节奏。",
-        "色彩应用：关注主辅色关系、色彩对比与主题氛围，尝试建立系列作品的统一色彩语言。",
-        "信息分层：能够区分标题、正文与辅助信息，重视阅读顺序、信息归类和视觉层级。",
-        "图形表达：具备基础图形处理与图文组合意识，尝试通过字体、图形和图像建立主题表达。",
-        "邮箱：3104221252@qq.com。期待进一步交流。"
+        "商业物料与视觉精修：中国农业银行网点宣传实践，将 UI 卡片化信息层级引入厅堂易拉宝、灯箱与适老桌牌，辅助拉新促活 100+；南京友能软件设计师助理经历，协作多端物料与界面输出。",
+        "品牌规范与三维包装：完成滴滴代驾 50 页完整 VIS 手册（基础系统 + 20 项跨触点应用）、理然异形三角盒与银杏礼遇包装刀版及 3D 渲染、C4D + Octane 产品与空间建模渲染。",
+        "数字产品与 UI 系统：独立完成 97 屏《见艺》非遗文化交互 App、20 组 Figma 组件库与原型治理插件 v2.0；补全《见艺造物》微信小程序与《见艺云台》1440px 商家后台 C↔B 商业闭环。",
+        "动态影像与 AI 工作流：掌握 After Effects 动效剪辑，以及 DeepSeek / 即梦 / Seedream / Seedance / Codex 等 AI 协同工具流，在保持高视觉审美的同时稳定交付。",
+        "联系方式：邮箱 3104221252@qq.com · 电话/微信 18118583320。期待进一步交流。"
       ],
       "source": "portfolio.pdf",
       "images": [],
+      "video": ""
+    },
+    {
+      "id": "X-022",
+      "title": "农行网点 · 厅堂营销视觉实战",
+      "en": "ABC BANK / CAMPAIGN VISUAL",
+      "department": "Photoshop / Illustrator / AIGC",
+      "category": "海报与视觉",
+      "date": "中国农业银行邳州市支行实习 · 商业实战",
+      "lead": "张恒瑀 · 宣传视觉设计",
+      "clearance": "COMMERCIAL CASE",
+      "abstract": "中国农业银行邳州市支行实习期间落地的厅堂营销与适老宣传物料，将移动端 UI 的卡片分组、数字锚点高亮与底部风控区隔引入线下易拉宝、立牌、灯箱与柜面桌牌，提升 3 秒信息抓取效率。",
+      "findings": [
+        "真实业务转化：视觉物料辅助网点完成个人掌银拉新促活 100+ 人、电子社保/医保激活服务 100+、三方存管与养老金转化 50+、信用卡意向客户转介 20+。",
+        "UI 卡片化信息重构：针对金融条款繁杂、厅堂阅读时间短的痛点，建立清晰的主次信息卡片、关键数字锚点高亮与底部风控提示区隔。",
+        "AI 底图辅助与合规终审：AI 快速生成无字场景氛围底图探索方向；设计端手工精校农行 VIS、期数利率与风险提示条款，满足银行级零容错合规落地要求。",
+        "分人群差异化策略：车主客群采用模块化权益网格；理财客群突出 91 天 / 2.10% / R2 核心指标；社区中老年客群放大字号与对比度，兼顾适老防诈可读性。"
+      ],
+      "source": "portfolio.pdf#page=3",
+      "images": [
+        {
+          "src": "works/abc-01-rollup.webp",
+          "width": 760,
+          "height": 1360,
+          "caption": "01 厅堂落地易拉宝 · 信用卡综合权益 (80×200cm)"
+        },
+        {
+          "src": "works/abc-02-standee.webp",
+          "width": 900,
+          "height": 1160,
+          "caption": "02 厅堂立牌 · 信用卡 ETC (A1 金属立架)"
+        },
+        {
+          "src": "works/abc-03-lightbox.webp",
+          "width": 900,
+          "height": 1160,
+          "caption": "03 理财灯箱 · 匠心灵珑 (壁挂背光框)"
+        },
+        {
+          "src": "works/abc-04-counter.webp",
+          "width": 1360,
+          "height": 820,
+          "caption": "04 柜面亚克力桌牌 · 适老防诈提醒"
+        }
+      ],
+      "video": ""
+    },
+    {
+      "id": "X-023",
+      "title": "滴滴代驾 · 50页品牌VIS手册",
+      "en": "DIDI DDRIVE / BRAND VIS MANUAL",
+      "department": "Illustrator / Brand VIS System",
+      "category": "品牌与三维",
+      "date": "2026 作品集升级版 · 品牌重塑全案",
+      "lead": "张恒瑀 · 品牌视觉识别设计",
+      "clearance": "BRAND VIS SYSTEM",
+      "abstract": "50 页完整企业形象识别规范手册（虚拟品牌重塑），涵盖标志方格制图、3a 安全留白、印刷级 CMYK 色标、吉祥物与连续纹样，以及办公事务、穿戴周边、包装刀版、车身涂装与门头导视等 20 项跨触点应用延展。",
+      "findings": [
+        "精密制图与防呆规范：围绕“微笑盾形 + 字母 D/i”构建代驾专属标识，系统制定 5A/25A 方格比例制图、3a 安全留白、最小 12mm 使用红线及错误应用禁例。",
+        "印刷级 CMYK 色彩标准：界定品牌主橙（C0 M65 Y100 K0）与炭黑 CMYK 印刷色标，附铜版纸与普通纸张显色容差说明，严守线下输出一致性。",
+        "吉祥物与辅助纹样资产：结合代驾头盔意象衍生吉祥物正背设定与橙蓝/黄蓝连续拼花纹样，为后续 20 项包装与周边提供可直接复用的标准视觉资产。",
+        "20 项跨触点应用落地：覆盖名片/工作证、手提袋/工服/折叠雨伞、包装盒刀版展开、服务车广告车身及线下门店门头导视，验证多材质与多尺寸规范执行力。"
+      ],
+      "source": "portfolio.pdf#page=6",
+      "images": [
+        {
+          "src": "works/didi-01-grid.webp",
+          "width": 985,
+          "height": 938,
+          "caption": "A-01 标志网格制图规范 (P.05/50)"
+        },
+        {
+          "src": "works/didi-02-color.webp",
+          "width": 1040,
+          "height": 963,
+          "caption": "A-04 品牌标准色 CMYK 规范 (P.12/50)"
+        },
+        {
+          "src": "works/didi-03-mascot.webp",
+          "width": 1040,
+          "height": 939,
+          "caption": "A-05 品牌吉祥物正背设定 (P.27/50)"
+        },
+        {
+          "src": "works/didi-04-pattern.webp",
+          "width": 1040,
+          "height": 753,
+          "caption": "A-06 辅助图形与连续纹样 (P.26/50)"
+        },
+        {
+          "src": "works/didi-05-card.webp",
+          "width": 880,
+          "height": 724,
+          "caption": "B-01 商务名片正反版式 (P.30/50)"
+        },
+        {
+          "src": "works/didi-06-bag.webp",
+          "width": 880,
+          "height": 771,
+          "caption": "B-05 多规格品牌手提袋 (P.34/50)"
+        },
+        {
+          "src": "works/didi-07-box.webp",
+          "width": 880,
+          "height": 690,
+          "caption": "B-12 包装盒结构与刀版尺寸 (P.41/50)"
+        },
+        {
+          "src": "works/didi-08-store.webp",
+          "width": 880,
+          "height": 686,
+          "caption": "B-17 线下门店门头与导视 (P.46/50)"
+        }
+      ],
+      "video": ""
+    },
+    {
+      "id": "X-024",
+      "title": "包装结构刀版与3D效果图",
+      "en": "LIRAN × GINKGO / PACKAGING 3D",
+      "department": "Illustrator / Photoshop / 3D 建模渲染",
+      "category": "品牌与三维",
+      "date": "2026 作品集升级版 · 包装结构与三维",
+      "lead": "张恒瑀 · 包装与三维视觉",
+      "clearance": "PACKAGING & 3D",
+      "abstract": "理然 MAKE ESSENSE（男士护肤）与银杏礼遇（地域文创礼袋）双风格包装全流程实践，完整覆盖异形盒/手提袋印刷刀版展开绘制与三维立体棚拍效果图呈现。",
+      "findings": [
+        "理然 · 异形刀版与流体肌理：围绕“早补水、晚修复”男士护肤定位，以克莱因蓝流体墨韵叠印极简黑白字标；完整绘制三角棱柱盒与手提袋展开刀版（含裁切、折痕与孔位规范）。",
+        "理然 · 3D 立体映射成型：将平面刀版精准贴合至三维盒体与袋体模型，验证结构咬合与侧面文字走向，并与 C4D 品牌展台形成系列联动。",
+        "银杏礼遇 · 地域礼袋与 3D 呈现：以水彩手绘表现金黄银杏叶与银杏果细节，结合梯形自立礼袋结构、极简金色徽标与线描伴手礼盒，在素白展台柔和棚拍光影下呈现清雅东方礼赠调性。"
+      ],
+      "source": "portfolio.pdf#page=11",
+      "images": [
+        {
+          "src": "works/pkg-01-liran-box-3d.webp",
+          "width": 729,
+          "height": 525,
+          "caption": "01 理然异形三角棱柱盒 · 3D 立体成型效果图"
+        },
+        {
+          "src": "works/pkg-02-liran-box-dieline.webp",
+          "width": 989,
+          "height": 795,
+          "caption": "02 理然异形三角棱柱盒 · 印刷刀版展开图"
+        },
+        {
+          "src": "works/pkg-03-liran-bag-3d.webp",
+          "width": 642,
+          "height": 672,
+          "caption": "03 理然配套手提袋 · 3D 立体展示效果图"
+        },
+        {
+          "src": "works/pkg-04-liran-bag-dieline.webp",
+          "width": 1024,
+          "height": 655,
+          "caption": "04 理然配套手提袋 · 平面刀版与孔位规范"
+        },
+        {
+          "src": "works/pkg-05-ginkgo-3d.webp",
+          "width": 1024,
+          "height": 576,
+          "caption": "05 银杏礼遇 · 异形礼袋与礼盒 3D 效果图"
+        }
+      ],
+      "video": ""
+    },
+    {
+      "id": "X-025",
+      "title": "《见艺》非遗文化交互 App",
+      "en": "JIYI / HERITAGE INTERACTION APP",
+      "department": "Figma / iOS 390×844 / 97 Screens",
+      "category": "UI与图形",
+      "date": "2026 作品集升级版 · 原创移动端 UI 全案",
+      "lead": "张恒瑀 · 独立产品与 UI 设计",
+      "clearance": "FLAGSHIP UI SYSTEM",
+      "abstract": "以“掌上非遗展馆 + 轻量手作案台”为定位的原创移动产品设计，打通沉浸观展、暗室细看、折剪研习、纹样共创与趣味互动全链路；独立完成 5 大 Tab 架构、97 屏 iOS 高保真、20 组 Figma 交互组件库及自研原型治理插件 v2.0。",
+      "findings": [
+        "暗黑/宣纸双视觉语言：首页、暗室观物与光影戏台采用暗墨棕（#1A1310）+ 暖灯金聚焦器物光影；图鉴、详情、印染案台与日课切回宣纸暖白（#F7F4EC）+ 朱砂红，确保长图文与高频交互零疲劳。",
+        "三大轻量级非遗微交互：光影戏台支持三幕拖拽走位与 27 变体调光步进面板；印染案台支持九宫格单格/左右对称落印拼搭；看图辨艺配备即时红框纠错与底部升起 5/5 成绩复盘闭环。",
+        "20 组组件库与原生动效语法：制定 Push/Pop（0.34s cubic(0.22,1,0.36,1)）、5 Tab Dissolve、6 组 Smart Animate 共享元素形变与 1.2s 骨架渲染加载态等完整状态兜底。",
+        "自研 Figma 原型治理插件 v2.0：针对 97 屏手工连线易出现返回死循环与热区冲突的问题，编写插件自动排查死链、统一贝塞尔曲线，同时无损保留画布内全部 INSTANCE 组件变体交互。"
+      ],
+      "source": "portfolio.pdf#page=14",
+      "images": [
+        {
+          "src": "works/jiyi-01-dark-home.webp",
+          "width": 1200,
+          "height": 896,
+          "caption": "01 发现首页「一幕皮影」暗室沉浸主视觉"
+        },
+        {
+          "src": "works/jiyi-02-hand-catalog.webp",
+          "width": 1200,
+          "height": 896,
+          "caption": "02 非遗图鉴「双鹊牡丹」宣纸手持实景"
+        },
+        {
+          "src": "works/jiyi-03-detail.webp",
+          "width": 780,
+          "height": 1688,
+          "caption": "03 作品详情 · 器物档案与折剪日课联动"
+        },
+        {
+          "src": "works/jiyi-04-darkroom.webp",
+          "width": 780,
+          "height": 1688,
+          "caption": "04 暗室细看 · 180% 镂雕微距检视"
+        },
+        {
+          "src": "works/jiyi-05-stage.webp",
+          "width": 780,
+          "height": 1688,
+          "caption": "05 光影戏台 · 三幕走位与 27 变体调光"
+        },
+        {
+          "src": "works/jiyi-06-dye.webp",
+          "width": 1200,
+          "height": 896,
+          "caption": "06 印染案台 · 九宫格对称落印手持实景"
+        },
+        {
+          "src": "works/jiyi-07-cocreate.webp",
+          "width": 780,
+          "height": 1688,
+          "caption": "07 纹样共创 · 母题×媒材生成成果与导出"
+        }
+      ],
+      "video": "",
+      "demo": "demos/jiyi/index.html"
+    },
+    {
+      "id": "X-026",
+      "title": "《见艺造物》非遗商业化小程序",
+      "en": "JIANYI COMMERCE / MINI-PROGRAM UI",
+      "department": "Figma / HTML Prototype / 329 Flows",
+      "category": "UI与图形",
+      "date": "2026 作品集升级版 · C端商业闭环 UI",
+      "lead": "张恒瑀 · UI 与交互设计",
+      "clearance": "MINI-PROGRAM UI",
+      "abstract": "承接《见艺》文化观展体验，补全非遗文创零售与线下工坊预约的商业化微信小程序；采用 390×844 iOS 栅格、10 套高复用交互组件与 329 条原型连线，先以 HTML 原型验证状态流转，再完成 Figma 1:1 视觉与交互落地。",
+      "findings": [
+        "4-Tab 导航收敛与交易闭环：将核心入口收敛为「造物、工坊、购物袋、我的」4 枚统一线性底栏，精简冗余定制入口，并参照成熟电商心智补齐规格浮层、订单详情、电子核销码与退款售后流。",
+        "宣纸朱砂视觉与满幅构图：延续宣纸暖白（#F5F1E8）、朱砂红（#9A3324）与靛蓝（#27496D）体系，以棚拍商业主图与原生非遗实景满幅大卡平衡电商可读性与手作器物高溢价质感。",
+        "交互走查与体验调优：解决筛选触发全页重渲染导致轮播重启的问题（改为局部更新并拆独立筛选组件）；将热区从实例根节点下沉至内部按钮，恢复自动左滑轮播与 4 套底部抽屉浮层。",
+        "Figma 原型链接：https://www.figma.com/design/0PhIpqohCyeQDAnoqqdVK9"
+      ],
+      "source": "portfolio.pdf#page=18",
+      "images": [
+        {
+          "src": "works/mp-00-cover.webp",
+          "width": 1440,
+          "height": 840,
+          "caption": "00 五屏交易闭环总览 · 造物首页至工坊核销"
+        },
+        {
+          "src": "works/mp-01-home.webp",
+          "width": 259,
+          "height": 1568,
+          "caption": "01 造物首页 · 轮播与门类筛选长页"
+        },
+        {
+          "src": "works/mp-02-spec.webp",
+          "width": 390,
+          "height": 844,
+          "caption": "02 商品规格浮层 · 标准/轻定制切换"
+        },
+        {
+          "src": "works/mp-03-bag.webp",
+          "width": 390,
+          "height": 844,
+          "caption": "03 购物袋 · 件数加减与满减计价"
+        },
+        {
+          "src": "works/mp-04-mine.webp",
+          "width": 410,
+          "height": 867,
+          "caption": "04 我的 · 订单状态筛选"
+        },
+        {
+          "src": "works/mp-05-ticket.webp",
+          "width": 406,
+          "height": 952,
+          "caption": "05 订单详情 · 电子工坊核销码与退款流"
+        }
+      ],
+      "video": "",
+      "demo": "demos/jianyi-commerce/index.html?mode=mobile"
+    },
+    {
+      "id": "X-027",
+      "title": "《见艺云台》商家数据后台",
+      "en": "JIANYI CLOUD / B-END DASHBOARD",
+      "department": "Figma / 1440px Grid / C↔B Sync",
+      "category": "UI与图形",
+      "date": "2026 作品集升级版 · B端工作台设计",
+      "lead": "张恒瑀 · B端产品与 UI 设计",
+      "clearance": "B-END WORKBENCH",
+      "abstract": "实时承接《见艺造物》C 端订单与工坊预约回流的 1440px 非遗商家经营后台，通过「左导航 + 顶栏 KPI + 中部趋势榜 + 下部主从工单台」一屏完成派单、发货、库存补货与扫码核销闭环。",
+      "findings": [
+        "主从联动免跳转架构：将高频接单、派发手作、物流发货与定制打样单全部收敛在右栏详情区（06A→06C），显著降低商家高频操作下的跨页切换成本。",
+        "6 大核心经营视图：覆盖 06A 经营总览（今日/7日/30日 KPI 切换 + 7 日营收趋势 + 非遗 IP 排行）、06E 文创商品与库存 +20 快捷补货、06F 工坊排期扫码核销及居中定制打样生产单弹窗。",
+        "设计定义 × AI 辅助同步：设计端制定 1440px 栅格、模块优先级与工单状态机；AI 辅助将 6 页 HTML 视图批量同步至 Figma 组件框架，缩短重复搭帧耗时。",
+        "逐屏真图验收调优：逐页核对还原度并修复 232 处自动布局高度锁死、重复 Flow 入口与 06D 角标裁切，重绑 150 个图片图层并完成断链检查（0 重叠 / 0 断链）。"
+      ],
+      "source": "portfolio.pdf#page=19",
+      "images": [
+        {
+          "src": "works/pc-01-overview.webp",
+          "width": 1440,
+          "height": 1041,
+          "caption": "01 06A 经营总览 · 1440px 实时工单调度台全页"
+        },
+        {
+          "src": "works/pc-02-inventory.webp",
+          "width": 1440,
+          "height": 1026,
+          "caption": "02 06E 文创商品与库存 +20 快捷补货"
+        },
+        {
+          "src": "works/pc-03-verify.webp",
+          "width": 1440,
+          "height": 1026,
+          "caption": "03 06F 工坊排期与扫码核销"
+        },
+        {
+          "src": "works/pc-04-modal.webp",
+          "width": 1440,
+          "height": 1026,
+          "caption": "04 居中工坊定制打样生产单弹窗"
+        }
+      ],
+      "video": "",
+      "demo": "demos/jianyi-commerce/index.html?mode=desktop"
+    },
+    {
+      "id": "X-028",
+      "title": "商业 App 界面临摹与规范拆解",
+      "en": "COMMERCIAL UI / REPLICATION STUDY",
+      "department": "Figma / iOS Grid / Component Spec",
+      "category": "UI与图形",
+      "date": "2026 作品集升级版 · 多品类 UI 专项训练",
+      "lead": "张恒瑀 · UI 专项拆解训练",
+      "clearance": "UI PRACTICE STUDY",
+      "abstract": "在原创全案《见艺》之外，针对流媒体音乐与 K12 在线教育两类典型 C 端产品开展像素级拆解与真机样机临摹训练，系统打磨多品类配色体系、金刚区图标、状态卡片与导航规范。",
+      "findings": [
+        "BEAT.MUSIC 音乐流媒体 · 5 屏全链路临摹：完整拆解 5 大核心 Tab，重点训练高饱和品牌红顶栏、金刚区 6 宫格、横向歌单轮播、VIP 卡片与底部常驻迷你播放条的跨页组件一致性。",
+        "K12 在线学习 App · 3 屏核心流程临摹：完整拆解「学习首页 → 我的课程 → 课程详情」链路，训练绿白轻盈渐变氛围、彩色微拟物图标、日程轴进度节点与课程状态胶囊（已学习/开始学习/待开课）。",
+        "双品类视觉跨度掌控：在高密度暗/红娱乐流媒体与轻盈清透在线教育两类截然不同的商业调性间，强化 Figma 栅格还原精度与组件复用意识。"
+      ],
+      "source": "portfolio.pdf#page=20",
+      "images": [
+        {
+          "src": "works/uitrain-01-music.webp",
+          "width": 1440,
+          "height": 840,
+          "caption": "01 BEAT.MUSIC 音乐流媒体 · 5 屏全链路真机样机"
+        },
+        {
+          "src": "works/uitrain-02-k12.webp",
+          "width": 1160,
+          "height": 840,
+          "caption": "02 K12 在线学习 App · 3 屏核心流程真机样机"
+        }
+      ],
       "video": ""
     }
   ]

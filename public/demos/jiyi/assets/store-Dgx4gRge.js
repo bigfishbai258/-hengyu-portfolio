@@ -1,0 +1,1 @@
+import{v as e}from"./index-8fI4o0Sq.js";const i=e({dyeGrid:null,handbook:[{id:"seed-1",title:"双鹊牡丹 · 折剪练习",sub:"研习日课 · 四步完成",img:"img/card-papercut.jpg",date:"三月廿一"},{id:"seed-2",title:"九宫方阵 · 靛蓝",sub:"印染案台 · 5 印",img:"img/stamp-blue.png",date:"三月十九"}],creations:[],lastScore:null});export{i as s};
